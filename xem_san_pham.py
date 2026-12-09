@@ -2,9 +2,6 @@
 
 
 class ProductBrowser:
-    # Nút Quay lại / Tiến tới khi khách xem sản phẩm trên ứng dụng Tiki.
-    # current() là trang đang xem. back(), forward() trả trang đang xem sau khi bấm;
-    # không còn trang để quay lại / tiến tới thì giữ nguyên trang đang xem.
     def __init__(self, home):
         self._back = []
         self._forward = []
