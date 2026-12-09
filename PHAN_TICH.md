@@ -77,7 +77,3 @@ Gọi `n` là số phần tử trong ngăn tiến tới tại thời điểm g�
 | `forward()` | `O(1)` trung bình | Kiểm tra rỗng, `append()` và `pop()` ở cuối list đều `O(1)` trung bình. |
 
 Bộ nhớ phụ trợ là `O(b + f)`, với `b` và `f` lần lượt là số trang trong hai ngăn quay lại và tiến tới.
-
-## 8. Kết luận
-
-Đã sửa đủ ba lỗi: `forward()` lưu trang hiện tại vào `_back`; `visit()` xóa `_forward`; `back()` kiểm tra ngăn xếp rỗng trước khi lấy phần tử. Khi không còn trang để điều hướng, cả `back()` và `forward()` đều giữ nguyên trang hiện tại. Các thao tác trên không thay đổi tên lớp hoặc tên phương thức theo yêu cầu.
